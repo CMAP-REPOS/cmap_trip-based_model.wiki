@@ -1,5 +1,3 @@
-Welcome to the cmap_trip-based_model wiki!
+Welcome to the CMAP trip-based travel demand model.
 
-This repository contains the code needed to run the CMAP trip-based travel demand model.
-
-This wiki documents how to prepare and run the model.
+This documentation serves as the model's primary user guide.
