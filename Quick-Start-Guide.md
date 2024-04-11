@@ -1,4 +1,4 @@
-Requires Anaconda, git, and R (with all necessary R packages) to be installed on the machine.
+Requires Anaconda, git, and R (with all necessary R packages) to be installed on the machine. To run additional scenarios after setting up the first, copy the first scenario before submitting it and repeat the steps below starting from step 1c. Make sure Anaconda Prompt is working in ../cmap_trip-based_model/ before the command in 1c is used.
 
 1. With Anaconda Prompt in the target directory on a modeling server's local drive:  
     a) clone this repo and move to the development branch.
