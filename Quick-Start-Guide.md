@@ -1,4 +1,4 @@
-Requires Anaconda, git, and R (with all necessary R packages) to be installed on the machine.
+Requires conda, git, and R (with all necessary R packages) to be installed on the machine.
 
 1. With Anaconda Prompt in the target directory on a modeling server's local drive:  
     a) clone this repo and move to the development branch.
