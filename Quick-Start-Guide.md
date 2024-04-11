@@ -7,7 +7,13 @@ Requires Anaconda, git, and R (with all necessary R packages) to be installed on
       cd cmap_trip-based_model
       git checkout develop
       ```
-    b) copy data from a previous model run. (arguments for recent_conformity and scenario should match the previous model run)
+    b) if a TBM conda environment already exists, reinstall local packages to use the latest source code.
+      ```cmd
+      conda activate CMAP-TRIP2
+      pip install -e src\Mode-Dest-TOD
+      pip install -e src\Mode-Dest-TOD\sharrow
+      ```
+    c) copy data from a previous model run. (arguments for recent_conformity and scenario should match the previous model run)
       ```cmd
       powershell -file copy_scenario_data.ps1 -recent_conformity c23q4 -scenario 100
       ```
