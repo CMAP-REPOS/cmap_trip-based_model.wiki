@@ -19,9 +19,25 @@ Requires Anaconda, git, and R (with all necessary R packages) to be installed on
       ```
 2. Update the project name in Emme > File > Project Settings and rename the .emp and .emp.prj files to match.
 3. Update "Database\batch_file.yaml"
+
+|| 2019 | 2025 | 2030 | 2035 | 2040 | 2045 | 2050
+-|--|--|--|--|--|--|--
+usualwfhpct | 0.0510* | 0.0869 | 0.0875 | 0.0880 | 0.0884 | 0.0884| 0.0882
+tc14pct | 0.1031 | 0.1257 | 0.1263 | 0.1270 | 0.1273 | 0.1272 | 0.1269
+
 4. Update growth rate in "prep_macros\distribute.trucks" and "prep_macros\distribute.poes"
 5. Update file location in "prep_macros\build_tod_transit" and "prep_macros\initialize.scenarios"
 6. Update `visitor_trips_growth_factor` and `downtown_surcharge_rates` for `TNC` and `TNC_pooled`  in "Database\cmap_trip_config.yaml"
+
+Scenario Year | Visitor trip growth factor
+-- | --
+2019 | 1.00
+2025 | 1.05
+2030 | 1.18
+2035 | 1.34
+2040 | 1.51
+2045 | 1.70
+2050 | 1.92
 7. Make a copy of the previous model run. Copy "useful_macros\input_data_mac.py" from the model run being set up to "useful_macros\\" in the copy. Run the script in the previous scenario using Emme Python. Copy the resulting preload congested travel time files (those with preload or timau in the name) from "Database\default_base_year" in the copy to the same location in the model run being set up.
 8. Run "trip_gen.bat" module 3
 9. Run "run_cleanup_script.bat"
