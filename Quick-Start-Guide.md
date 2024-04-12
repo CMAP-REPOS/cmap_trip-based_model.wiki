@@ -20,8 +20,8 @@ Requires Anaconda, git, and R (with all necessary R packages) to be installed on
 2. Update the project name in Emme > File > Project Settings and rename the .emp and .emp.prj files to match.
 3. Update "Database\batch_file.yaml"
 
-|| 2019 | 2025 | 2030 | 2035 | 2040 | 2045 | 2050
--|--|--|--|--|--|--|--
+| | 2019 | 2025 | 2030 | 2035 | 2040 | 2045 | 2050
+-- | -- | -- | -- | -- | -- | -- | --
 usualwfhpct | 0.0510* | 0.0869 | 0.0875 | 0.0880 | 0.0884 | 0.0884| 0.0882
 tc14pct | 0.1031 | 0.1257 | 0.1263 | 0.1270 | 0.1273 | 0.1272 | 0.1269
 
@@ -38,6 +38,7 @@ Scenario Year | Visitor trip growth factor
 2040 | 1.51
 2045 | 1.70
 2050 | 1.92
+
 7. Make a copy of the previous model run. Copy "useful_macros\input_data_mac.py" from the model run being set up to "useful_macros\\" in the copy. Run the script in the previous scenario using Emme Python. Copy the resulting preload congested travel time files (those with preload or timau in the name) from "Database\default_base_year" in the copy to the same location in the model run being set up.
 8. Run "trip_gen.bat" module 3
 9. Run "run_cleanup_script.bat"
