@@ -27,9 +27,9 @@ tc14pct | 0.1031 | 0.1257 | 0.1263 | 0.1270 | 0.1273 | 0.1272 | 0.1269
 
 4. Update growth rate in "prep_macros\distribute.trucks" and "prep_macros\distribute.poes"
 5. Update file location in "prep_macros\build_tod_transit" and "prep_macros\initialize.scenarios"
-6. Update `visitor_trips_growth_factor` and `downtown_surcharge_rates` for `TNC` and `TNC_pooled`  in "Database\cmap_trip_config.yaml"
+6. Update `visitor_trips_growth_factor`, `tnc : surcharge_rates : downtown` and `tnc_pooled : surcharge_rates : downtown` in "Database\cmap_trip_config.yaml". Downtown surcharge rates are both 0 in 2019 and 175 in 2020 or later.
 
-Scenario Year | Visitor trip growth factor
+Scenario year | Visitor trip growth factor
 -- | --
 2019 | 1.00
 2025 | 1.05
