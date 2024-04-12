@@ -39,7 +39,7 @@ Scenario year | Visitor trip growth factor
 2045 | 1.70
 2050 | 1.92
 
-7. Make a copy of the previous model run. Copy "useful_macros\input_data_mac.py" from the model run being set up to "useful_macros\\" in the copy. Run the script in the previous scenario using Emme Python. Copy the resulting preload congested travel time files (those with preload or timau in the name) from "Database\default_base_year" in the copy to the same location in the model run being set up.
+7. Make a copy of the previous model run. Copy "useful_macros\input_data_mac.py" from the model run being set up to "useful_macros\\" in the copy. Run the script in the previous run using Emme Python. TIP: Use EMME Shell and the python command to run the script - the prompt for "your project number" refers to the previous model run. Copy the resulting preload congested travel time files (those with preload or timau in the name) from "Database\default_base_year" in the copy to the same location in the model run being set up.
 8. Run "trip_gen.bat" module 3
 9. Run "run_cleanup_script.bat"
 10. Run the following macros, in order, using Emme Prompt:  
