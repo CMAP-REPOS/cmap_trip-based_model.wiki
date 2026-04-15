@@ -11,8 +11,7 @@ drive, clone this repo and move to the main branch.
       git checkout main
       ```
 
-2. Update configuration settings in *Database\batch_file.yaml*. Ignore
-`usualwfhpct` and `tc14pct` until step 4.
+2. Update configuration settings in *Database\batch_file.yaml*.
 
 3. Update the `similar_model_version` setting in
 *Scripts\prepare\conformity_scenario\hand\config.yaml*.
@@ -23,7 +22,6 @@ drive, clone this repo and move to the main branch.
       * rename the project.
 
    After the script runs, follow the instructions in the console to:
-      * set the WFH rates.  
       * set the trip growth factors.  
       * set the TNC surcharge rates.
 
