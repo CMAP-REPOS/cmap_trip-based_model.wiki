@@ -1,15 +1,8 @@
-Requires Anaconda, git, and R (with all necessary R packages) to be installed
-on the machine. To run additional scenarios after setting up the first, copy
+To run additional scenarios after setting up the first, copy
 the first scenario before submitting it, and repeat the steps below starting
 from step 2.
 
-1. With Anaconda Prompt in the target directory on a modeling server's local
-drive, clone this repo and move to the main branch.
-      ```cmd
-      git clone https://github.com/CMAP-REPOS/cmap_trip-based_model.git
-      cd cmap_trip-based_model
-      git checkout main
-      ```
+1. Clone the repository and checkout the main branch or download a copy of the main branch. 
 
 2. Update configuration settings in *Database\batch_file.yaml*.
 
