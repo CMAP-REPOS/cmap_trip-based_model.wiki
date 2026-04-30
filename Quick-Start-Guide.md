@@ -2,7 +2,7 @@ To run additional scenarios after setting up the first, copy
 the first scenario before submitting it, and repeat the steps below starting
 from step 3.
 
-1. Clone the repository and checkout the main branch or download a copy of the main branch.
+1. Create a folder using <model version>_<scenario code>_<run_start_date> (e.g, c26q2_100_20260430) as the naming convention. Then, clone the repository to that folder and checkout the main branch.
 
 2. Run *Scripts\manage_envs\install_envs.ps1*
 
