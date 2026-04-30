@@ -1,6 +1,11 @@
 1. Clone the repository, or use an existing clone, and checkout the main branch. If using an existing clone, be sure to update your local main branch by pulling any new commits from the remote main branch.
 
-2. Run *Scripts\manage_envs\install_envs.ps1*
+2. Run *Scripts\manage_envs\install_envs.ps1* to:
+      * install [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main) if it is not already installed.
+      * install [uv](https://docs.astral.sh/uv/) if it is not already installed.
+      * create the `tbm-r` conda environment if it does not exist.
+      * create the `cmap-modedest` conda environment if it does not exist.
+      * sync the base uv environment with a lock file and link it to the EMME API.
 
 3. Copy the repository to a folder using <*model version*>\_<*scenario code*>\_<*run start date*> (e.g, c26q2_100_20260430) as the naming convention.
 
